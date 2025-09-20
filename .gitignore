@@ -1,0 +1,40 @@
+# ── Python ───────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+*.log
+
+# ── venv ─────────────────────────────
+venv/
+.env
+.env.prod
+.env.local
+
+# ── IDE ──────────────────────────────
+.vscode/
+.idea/
+*.iml
+
+# ── Alembic ──────────────────────────
+migrations/versions/*.pyc
+migrations/versions/__pycache__/
+
+# ── Docker ───────────────────────────
+*.pid
+*.seed
+*.db
+*.sqlite3
+
+# ── OS files ─────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Tests / Coverage ─────────────────
+.coverage
+htmlcov/
+.pytest_cache/
