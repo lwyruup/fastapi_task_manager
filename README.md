@@ -1,6 +1,6 @@
 # FastAPI Task Manager
 
-Task Manager is a learning Kanban-style application for managing projects, boards, columns, and tasks.  
+Task Manager is an application for managing projects, boards, columns, and tasks.  
 Stack: FastAPI, SQLAlchemy, Alembic, PostgreSQL, Docker.
 
 ## Technologies
